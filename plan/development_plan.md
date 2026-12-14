@@ -12,7 +12,7 @@
 | Phase | Scope | Status |
 | --- | --- | --- |
 | Phase 0 | Environment & API Contract Alignment | Done |
-| Phase 1 | Core Types, API Client & Date Utilities | Not Started |
+| Phase 1 | Core Types, API Client & Date Utilities | Done |
 | Phase 2 | Shared App Shell & UI Primitives | Not Started |
 | Phase 3 | `/` — Today Plan | Not Started |
 | Phase 4 | `/tasks` — All Tasks (Catalog, Filter & Sort) | Not Started |
@@ -44,15 +44,15 @@
 
 ## Phase 1 — Core Types, API Client & Date Utilities
 
-- [ ] Create `types/planner.ts`:
-  - [ ] Enums/unions: `TaskType` (`daily`, `weekly`, `monthly`, `quarterly`, `one_time`), `TaskCategory` (`Health`, `Learning`, `Works`, `Home`, `Games`), `TaskStatus` (`open`, `pending`, `done`, `dropped`), `PlanSource` (`planned`, `randomized`, `manual`), `BoardColumnKey` (`open_task`, `today`, `tomorrow`, `in_two_days`, `next_week`), `ReportGranularity` (`daily`, `weekly`, `monthly`, `quarterly`)
-  - [ ] Interfaces/DTOs for Task, DailyPlan, DailyPlanItem, WeeklySummary, BoardResponse, ReportSummary, ReportTrend
-- [ ] Create `lib/date.ts`:
-  - [ ] `getTodayWIB()`, `shiftDateWIB(dateStr, days)`, `formatDisplayDateWIB(dateStr)`
-  - [ ] Period helpers for Daily / Weekly / Monthly / Quarterly `anchor_date` navigation
-- [ ] Create `lib/api.ts`:
-  - [ ] Base `fetch` wrapper using `process.env.NEXT_PUBLIC_API_BASE_URL` with typed error handling
-  - [ ] Endpoint functions for Today Plan, Tasks, Board, and Reports
+- [x] Create `types/planner.ts`:
+  - [x] Enums/unions: `TaskType` (`daily`, `weekly`, `monthly`, `quarterly`, `one_time`), `TaskCategory` (`Health`, `Learning`, `Works`, `Home`, `Games`), `TaskStatus` (`open`, `pending`, `done`, `dropped`), `PlanSource` (`planned`, `randomized`, `manual`), `BoardColumnKey` (`open_task`, `today`, `tomorrow`, `in_two_days`, `next_week`), `ReportGranularity` (`daily`, `weekly`, `monthly`, `quarterly`)
+  - [x] Interfaces/DTOs for Task, DailyPlan, DailyPlanItem, WeeklySummary, BoardResponse, ReportSummary, ReportTrend
+- [x] Create `lib/date.ts`:
+  - [x] `getTodayWIB()`, `shiftDateWIB(dateStr, days)`, `formatDisplayDateWIB(dateStr)`
+  - [x] Period helpers for Daily / Weekly / Monthly / Quarterly `anchor_date` navigation
+- [x] Create `lib/api.ts`:
+  - [x] Base `fetch` wrapper using `process.env.NEXT_PUBLIC_API_BASE_URL` with typed error handling
+  - [x] Endpoint functions for Today Plan, Tasks, Board, and Reports
 
 ---
 
